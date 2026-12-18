@@ -1,0 +1,5 @@
+# bin/build artifacts
+bin/
+obj/
+*.user
+.vs/
